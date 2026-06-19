@@ -1,0 +1,15 @@
+# Don't track the dataset (too large, not yours to redistribute)
+*.csv
+AIML Dataset.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
